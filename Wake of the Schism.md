@@ -14,6 +14,12 @@ tags:
     + [[Galloway]]
     + [[Farne Islands]]
 
+## Plot lines
+
++ PCs
+    + Hamish' Visions
+    + Thom's Vissions and Curse of Venus
+
 ![[diedne.jpeg]]
 
 # Introduction
@@ -98,7 +104,7 @@ Some is conjecture, but most is just fiction.
     + This marks the beginning of the end
 + After 1012] Diedne's only strong position is in Loch Leglean.
     + The War is still raging in Scotland and in [[Northumbria]].
-+ *1015* [[Knut]] lands in [[Wessex]]
++ *1015* [[Knut of Denmark]] lands in [[Wessex]]
      (See [wikipedia](https://en.wikipedia.org/wiki/Cnut#Landing_in_Wessex))
 + *1016* Knut conquers England
      See [wikipedia](https://en.wikipedia.org/wiki/Cnut#Landing_in_Wessex))
