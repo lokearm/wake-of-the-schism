@@ -54,16 +54,11 @@ From the other covenants there have been little or no news for several years.
 [[Eadric Streona]],
 the Ealdorman of Mercia, outlawed magic completely soon when he took power in 1007.  This bold move has also influenced attitudes in East Anglia and Wessex, even if it is not official law there.  The ban has caused serious problems to many Hermetic Magi and one or two covenants fell as a direct result.  Redcaps are warned to avoid rousing suspicion or risking associations with the Order.
 
-### Other points of contact}
+### Other points of contact
 
-[[Carl|Carl the innkeeper]]
-is a retired grog from one of the covenants in Normandy and now he runs a tavern called the Old Broom in Calais.  He is very helpful to the redcaps and other travelling magi.  Because of the Schism, he tries to keep a low profile, so this is not universally known.  However, redcaps, quaesitores, and hoplites with a commission will normally be told.
++ [[Carl the innkeeper]]
 
-His tavern is widely used as a meeting point for redcaps from neighbouring tribunals.  They try to meet there the last full moon of Spring and Autumn.  However, redcaps from Stonehenge have not been seen for years.
-
-Sometimes, when they can spare the time, redcaps stay at the tavern for a season or two, to serve as a contact point.  Still, the tavern is too vulnerable to serve as a Mercere House, even in peace time and certainly now.
-
-### Mission}
+### Mission
 
 Moving into potentiall hostile territory, the redcap will have to improvise
 as they see fit.  However, the following objectives are important for the Order.
