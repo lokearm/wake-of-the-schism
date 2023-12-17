@@ -58,6 +58,8 @@ Also note that little historical research underlies this document.  Some
 historical references may be accurate, but that would be the exception.
 Some is conjecture, but most is just fiction.
 
++ House rules for [[Diedne Magic]]
+
 ## Hermetic Situation
 
 + There are almost no Mercere Portals.  #Mercere-Portal
