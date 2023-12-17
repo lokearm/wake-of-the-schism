@@ -14,6 +14,8 @@ tags:
     + [[Galloway]]
     + [[Farne Islands]]
 
+![[diedne.jpeg]]
+
 # Introduction
 
 This is an idea for a slightly non-standard setting for Ars Magica.
