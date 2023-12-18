@@ -9,6 +9,13 @@ tags:
 
 + [[Giants]]
 
+
+## Giants' Castle
+
+#giant
+A redcap is held prisoner, serving as kitchen help.
+#redcap
+
 ## The golden chain
 
 + ReTe29 (constant effect) - ward against metal and stone

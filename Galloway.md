@@ -22,10 +22,9 @@ If the party has done a little research, they have good directions for Dumfries
 which is the largest town in the area, Dunwald where the magi are known to have
 stayed, and Wicker Hill which is or was the Diedne covenant.
 In our run of the saga, they had found a shepherd's daughter bethrothed to one of the grogs, and she
-had an arcane connection to him.  Casting the \emph{Inexorable Search} they found him to be at Fergus'
+had an arcane connection to him.  Casting the *Inexorable Search* they found him to be at Fergus'
 manor at Mansfield.
-From Ungulus they have to hike through rough terrain most of the way to Carlisle,
-\index{Carlisle}
+From Ungulus they have to hike through rough terrain most of the way to [[Carlisle]],
 but from Carlisle to Dumfries there is a decent carriage way.
 It is not Roman standard, but it is easy enough to find.
 
@@ -43,39 +42,30 @@ Source of gossip
 
 The Gift is associated with Diedne and feared more than normal.
 
-## Giants' Cave
-
-#giant
-A redcap is held prisoner.
-#redcap
-He can be found strung up even if the giants are out.
-
-## Peoplex
+## People
 
 + [[Maine ex Mercere]]
 + [[Chronos ex Mercere]]
 + [[Fergus mac Douglas]]
 + [[Gwaine]] betrothed to Elissa at Ungulus
-+ [[Tessa of Tytalus]] Is she still alive?
++ [[Tessa ex Tytalus]] Is she still alive?
++ Villagers
++ [[Suanach the Gruagachan]] is an Hermetic magus
+	+ other Gruagachan would be allies
 
 ### Giants
 
 The Giants are allies of the Diedne.
 #giant
 
-\subsection{Villagers}
-
-\subsection{Hedge Wizard}
-
-The Gruagachan should be allies of the Order.
-\textbf{TODO} look up
-
 ## The Magi of Ungulus
 
-+ One killed in a trap in [[Dunwald]]
++ [[Tacitus of Tremere]] killedin a trap in [[Dunwald]]
       with one score auxiliaries
       and two shield grogs
-+ The other two marched on [[Wicker Hill]]
++ [[Frederic ex Flambeau]] killed at [[Wicker Hill]]
++ [[Tessa ex Tytalus]] is missing in the hills
+
 
 ### The six shield grogs
 
