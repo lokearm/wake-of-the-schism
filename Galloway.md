@@ -32,6 +32,7 @@ It is not Roman standard, but it is easy enough to find.
 + [[Dumfries]]
 + [[Dunwald]]
 + [[Wicker Hill]]
++ [[Beanstalk Regio]]
 
 
 ### Lord Fergus' Manor
@@ -54,7 +55,8 @@ He can be found strung up even if the giants are out.
 + [[Maine ex Mercere]]
 + [[Chronos ex Mercere]]
 + [[Fergus mac Douglas]]
-
++ [[Gwaine]] betrothed to Elissa at Ungulus
++ [[Tessa of Tytalus]] Is she still alive?
 
 ### Giants
 
@@ -68,17 +70,14 @@ The Giants are allies of the Diedne.
 The Gruagachan should be allies of the Order.
 \textbf{TODO} look up
 
-\section{The Magi of Ungulus}
+## The Magi of Ungulus
 
-\begin{itemize}
-   \item One killed in a trap in Dunwald\index{Dunwald}
++ One killed in a trap in [[Dunwald]]
       with one score auxiliaries
       and two shield grogs
-   \item The other two marched on Wicker Hill
-      \index{Wicker Hill}
-\end{itemize}
++ The other two marched on [[Wicker Hill]]
 
-\subsection{The six shield grogs}
+### The six shield grogs
 
 The shield grogs had magic items, mostly defensive.
 \index{shield grogs}
@@ -90,60 +89,36 @@ wizard sidestep effect, one circling winds of protection, and
 one bear's fortitude between them, or maybe more.  Two items per
 grog is not excessive in this team.
 \index{Incendior Homine}
-\begin{enumerate}
-  \item  Weightless Chain + Incendior Homine
-  \item  Weightless Chain + Incendior Homine
-  \item  Circling Winds + Incendior Homine + Broomstick
-  \item  Wizard's Sidestep + Incendior Homine
-  \item  Bear's fortitude + Flaming Sword + Invisibility Cloak
-  \item  Bear's fortitude + Flaming Sword  + Invisibility Cloak
-\end{enumerate}
++ Weightless Chain + Incendior Homine
++ Weightless Chain + Incendior Homine
++ Circling Winds + Incendior Homine + Broomstick
++ Wizard's Sidestep + Incendior Homine
++ Bear's fortitude + Flaming Sword + Invisibility Cloak
++ Bear's fortitude + Flaming Sword  + Invisibility Cloak
 This is 15 lesser items.
 
-\subsubsection{Gwaine}
 
-Gwaine is betrothed to Elissa, a shepherd's daughter at Ungulus,
-who has born his child.
-
-\textbf{Characteristics}
-Int -2, Per 0, Com -1, Pre -1, 
-Str +2, Sta +2, Dex +2, Qik +2
-
-\textbf{Personality}
-Consciencious +2, Brave -1, Adventurous -3
-
-He has learnt that most commoners are wary of magi and their associates
-and has therefore not revealed to Fergus that he has been serving magi.
-
-\subsection{Diedne Magi}
+### Diedne Magi
 
 One or two have escaped.
 
-\subsection{Tessa of Tytalus}
-\index{Tessa ex Tytalus}
 
-Is she still alive?
-
-\subsection{The Diedne Spy}
+## The Diedne Spy
 
 Raven shapeshifter
 \index{raven shapeshifter}
 
-\section{Plot lines}
+## Plot lines
 
-\begin{itemize}
-        \item The redcap has left a diary.
-	\item Betrayal.  A Diedne in disguise.
++ The redcap has left a diary.
++ Betrayal.  A Diedne in disguise.
 	   \textbf{READ} Subrosa on Diedne
-	\item Red Herring.  A villager with magical air.
-	\item Grogs trapped in a regio in the valley of giants
-	\item UnGifted Gruagachan scouts approach.
++ Red Herring.  A villager with magical air.
++ Grogs trapped in a regio in the valley of giants
++ UnGifted Gruagachan scouts approach.
 	   \textbf{READ} HMRE
            \index{gruagachan}
-	\item Jack and the Beanstalk
-	\item Giants \textbf{READ} RoP:M
-           \index{giants}
-  \item Could someone lead the magi into a trap?
-\end{itemize}
++ Jack and the Beanstalk
++ Giants \textbf{READ} RoP:M #giant
++ Could someone lead the magi into a trap?
 
-+ [[Beanstalk Regio]]
