@@ -102,7 +102,7 @@ Some is conjecture, but most is just fiction.
 + *1011* Tribunal in Stonehenge, but it was not quorate
 + *1012* Fall of Branugurix in Britanny #covenant/Branugurix
     + This marks the beginning of the end
-+ After 1012] Diedne's only strong position is in Loch Leglean.
++ After 1012 Diedne's only strong position is in Loch Leglean.
     + The War is still raging in Scotland and in [[Northumbria]].
 + *1015* [[Knut of Denmark]] lands in [[Wessex]]
      (See [wikipedia](https://en.wikipedia.org/wiki/Cnut#Landing_in_Wessex))
