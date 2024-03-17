@@ -2,6 +2,7 @@
 title: Wake of the Schism
 tags:
    - saga/schism
+Aliases: [ "#saga/schism" ]
 ---
 
 # Actual Play
