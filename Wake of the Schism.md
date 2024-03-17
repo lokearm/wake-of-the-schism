@@ -87,32 +87,32 @@ Some is conjecture, but most is just fiction.
     + Diedne seemed to have the upper hand.
 + 1008] Fall of Roma Nova in Kent.
      #covenant/Roma-Nova
-+ 1009] Nuinsil of Criamon begins his travels through Muslim lands,
++ 1009 Nuinsil of Criamon begins his travels through Muslim lands,
      the first of many such Criamon journeys in the Orient.
       Many of his House have done the same and brought back wisdom and strange philosophies.
       [HoH] It seems likely that his travels were spurred by a desire to escape the chaos of the War.
-+ 1010] House Tremere declares Wizard's War on House Diedne
++ 1010 House Tremere declares Wizard's War on House Diedne
     + House Guernicus performs the Curse of Thoth ritual [HoH:TL:144]
        #Curse-of-Thoth
     + After the Curse of Thoth, Diedne is start loosing major battles. 
-+ 1011] Emergency Grand Tribunal - House Diedne is renounced
++ 1011 Emergency Grand Tribunal - House Diedne is renounced
      #Grand-Tribunal
 + *Winter 1011* Fall of the Nameless Covenant in Wales (Tribunal of Stonehenge)
      #covenant/Nameless-Covenant
 + *1011* Tribunal in Stonehenge, but it was not quorate
 + *1012* Fall of Branugurix in Britanny #covenant/Branugurix
     + This marks the beginning of the end
-+ After 1012] Diedne's only strong position is in Loch Leglean.
++ After 1012 Diedne's only strong position is in Loch Leglean.
     + The War is still raging in Scotland and in [[Northumbria]].
-+ *1015* [[Knut of Denmark]] lands in [[Wessex]]
++ *1015*  [[Knut of Denmark]] lands in [[Wessex]]
      (See [wikipedia](https://en.wikipedia.org/wiki/Cnut#Landing_in_Wessex))
 + *1016* Knut conquers England
      See [wikipedia](https://en.wikipedia.org/wiki/Cnut#Landing_in_Wessex))
     + The last major battle  of the Schism takes place in Northumbria [non-canon]
-+ 1017] Official end of the Schism War [HoH:TL:144].
++ 1017 Official end of the Schism War [HoH:TL:144].
      The last individual Diedne magi are hunted down.
 + *December 1017*  [[Eadric Streona]] is killed in by king Knut.
-+ 1018] Tribunal.  It may or may not be quorate and
++ 1018 Tribunal.  It may or may not be quorate and
      it may or may not conclude that the War be over.
 + 1025] A Criamon sponsored covenant, Stellasper, is founded in the Scilly Isles.
      #Criamon  #covenant/Stellasper
