@@ -15,6 +15,7 @@ They may find general information in the covenant library
 may be more up to date than the tractatus.
 
 + [[Backstory in Galloway]]
++ Second Visit to [[Galloway 1014]]
 
 ## Arrival
 
@@ -31,16 +32,8 @@ It is not Roman standard, but it is easy enough to find.
 + [[Dumfries]]
 + [[Dunwald]]
 + [[Wicker Hill]]
++ [[Manor of Fergus]]
 + [[Beanstalk Regio]]
-
-
-### Lord Fergus' Manor
-
-Village and church nearby
-
-Source of gossip
-
-The Gift is associated with Diedne and feared more than normal.
 
 ## People
 
@@ -70,7 +63,7 @@ The Giants are allies of the Diedne.
 ### The six shield grogs
 
 The shield grogs had magic items, mostly defensive.
-\index{shield grogs}
+
 Each of them has either a flaming sword or an incendior
 homine.  Most of them have weightless chains, and two or
 three have invisibility cloaks.  These are spells with 
@@ -78,13 +71,15 @@ lab texts at Ungulus.  Additionally, there is probably one
 wizard sidestep effect, one circling winds of protection, and
 one bear's fortitude between them, or maybe more.  Two items per
 grog is not excessive in this team.
-\index{Incendior Homine}
-+ Weightless Chain + Incendior Homine
-+ Weightless Chain + Incendior Homine
-+ Circling Winds + Incendior Homine + Broomstick
-+ Wizard's Sidestep + Incendior Homine
-+ Bear's fortitude + Flaming Sword + Invisibility Cloak
-+ Bear's fortitude + Flaming Sword  + Invisibility Cloak
++ Frederics grogs; one fallen with items taken by a chance, one with Fergus
+	+ Weightless Chain + [[Incendior Homine]]
+	+ Weightless Chain + [[Incendior Homine]]
++ Tacitus grogs, fallen at [[Dunwald]] and items stolen by the Diedne
+	+ Bear's fortitude + Flaming Sword + Invisibility Cloak
+	+ Wizard's Sidestep + Incendior Homine
++ Tessa's Grogs
+	+ [[Golvar]] Circling Winds + Incendior Homine + Broomstick; he has the items and is searching for Tessa
+	+ [[Gwaine]] Bear's fortitude + Flaming Sword  + Invisibility Cloak; the cloak was lost and found by a teenager in [[Dunwald]]; he has the other two
 This is 15 lesser items.
 
 
@@ -92,11 +87,9 @@ This is 15 lesser items.
 
 One or two have escaped.
 
-
 ## The Diedne Spy
 
-Raven shapeshifter
-\index{raven shapeshifter}
++ Shapeshifter using [[Raven Cloak]]
 
 ## Plot lines
 
