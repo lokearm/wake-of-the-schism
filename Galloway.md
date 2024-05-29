@@ -71,7 +71,7 @@ lab texts at Ungulus.  Additionally, there is probably one
 wizard sidestep effect, one circling winds of protection, and
 one bear's fortitude between them, or maybe more.  Two items per
 grog is not excessive in this team.
-+ Frederics grogs; one fallen with items taken by a chance, one with Fergus
++ Frederics grogs; one fallen with items taken by a chancer, one with Fergus
 	+ Weightless Chain + [[Incendior Homine]]
 	+ Weightless Chain + [[Incendior Homine]]
 + Tacitus grogs, fallen at [[Dunwald]] and items stolen by the Diedne
@@ -79,7 +79,7 @@ grog is not excessive in this team.
 	+ Wizard's Sidestep + Incendior Homine
 + Tessa's Grogs
 	+ [[Golvar]] Circling Winds + Incendior Homine + Broomstick; he has the items and is searching for Tessa
-	+ [[Gwaine]] Bear's fortitude + Flaming Sword  + Invisibility Cloak; the cloak was lost and found by a teenager in [[Dunwald]]; he has the other two
+	+ [[Gwaine]] Bear's fortitude + Flaming Sword  + Invisibility Cloak; the cloak was lost and found by a teenager in [[Wicker Hill]]; he has the other two
 This is 15 lesser items.
 
 
