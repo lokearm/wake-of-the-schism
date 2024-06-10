@@ -3,6 +3,7 @@ title: The Beanstalk Regio
 tags:
    - location
    - regio/magical
+   - saga/schism
 ---
 
 # The Beanstalk Regio

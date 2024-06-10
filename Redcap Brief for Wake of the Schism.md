@@ -2,6 +2,7 @@
 title: Redcap Brief for Wake in the Schism
 tags:
    - story/brief
+   - saga/schism
 ---
 
 ## Redcap Brief}

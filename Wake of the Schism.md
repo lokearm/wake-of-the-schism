@@ -2,7 +2,7 @@
 title: Wake of the Schism
 tags:
    - saga/schism
-Aliases: [ "#saga/schism" ]
+aliases: [ "#saga/schism" ]
 ---
 
 # Actual Play
@@ -11,9 +11,11 @@ Aliases: [ "#saga/schism" ]
 	+ [[Rendez-vous in Calais]]
 	+ [[Morning on the Battle Field]]
 + Summer 2013
+	+ [[Corbridge]]
 + Autumn 2013
     + [[Galloway]]
     + [[Farne Islands]]
+	+ [[Pennines]]
 
 ## Plot lines
 
@@ -68,6 +70,8 @@ historical references may be accurate, but that would be the exception.
 Some is conjecture, but most is just fiction.
 
 + House rules for [[Diedne Magic]]
++ [[Character Generation]]
++ [[Hooks for the Wake of the Schism]]
 
 ## Hermetic Situation
 
@@ -86,7 +90,7 @@ Some is conjecture, but most is just fiction.
 + 1003] Fall of Lumen in Mercia.  #covenant/Lumen
     + In the first years, there were many battles, mainly on individual covenants.
     + Diedne seemed to have the upper hand.
-+ 1008] Fall of Roma Nova in Kent.
++ 1008 Fall of Roma Nova in Kent.
      #covenant/Roma-Nova
 + 1009 Nuinsil of Criamon begins his travels through Muslim lands,
      the first of many such Criamon journeys in the Orient.
@@ -115,10 +119,10 @@ Some is conjecture, but most is just fiction.
 + *December 1017*  [[Eadric Streona]] is killed in by king Knut.
 + 1018 Tribunal.  It may or may not be quorate and
      it may or may not conclude that the War be over.
-+ 1025] A Criamon sponsored covenant, Stellasper, is founded in the Scilly Isles.
++ 1025 A Criamon sponsored covenant, Stellasper, is founded in the Scilly Isles.
      #Criamon  #covenant/Stellasper
      They remain aloof from the Tribunal. [HtM]
-+ 1030] The Grand Tribunal
++ 1030 The Grand Tribunal
      #Grand-Tribunal
 
 ## The Redcaps in the Schism

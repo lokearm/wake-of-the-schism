@@ -3,6 +3,7 @@ title: The Giant
 tags:
    - npc
    - magical-being
+   - saga/schism
 ---
 
 ## The Giantess

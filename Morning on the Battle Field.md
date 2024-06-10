@@ -2,6 +2,7 @@
 title: Morning after the Battle
 tags:
    - story
+   - saga/schism
 ---
 
 # Morning after the Battle

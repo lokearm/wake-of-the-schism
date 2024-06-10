@@ -1,3 +1,10 @@
+---
+title: Galloway 1014
+tags:
+   - saga/schism
+---
+
+# Galloway 1014
 
 
 + [[Dumfries]]

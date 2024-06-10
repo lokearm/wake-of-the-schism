@@ -2,6 +2,7 @@
 title: Galloway
 tags:
    - area
+   - saga/schism
 ---
 
 # Galloway

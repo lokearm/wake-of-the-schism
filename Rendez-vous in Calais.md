@@ -2,6 +2,7 @@
 title: New arrivals from the Continent
 tags:
    - story
+   - saga/schism
 ---
 
 # New arrivals from the Continent
