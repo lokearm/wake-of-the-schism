@@ -6,26 +6,29 @@ tags:
    - saga/schism
 ---
 
++ The lord of the castle is away
++ Giantess in the kitchen
++ Son in the gatehouse
++ Smith enchanter in the basement
+
 ## The Giantess
 
-\begin{description}
-  \item[Magic Might] 16 (Corpus)
-  \item[Characteristics] 
++ **Magic Might** 16 (Corpus)
++ **Characteristics** 
       Int –3, Per +1, Pre 0, Com –3,
       Str +10, Sta +3, Dex +2, Qik -1
-  \item[Size] +4
-  \item[Season] Summer
-  \item[Confidence Score] 1 (3)
-  \item[Virtues] Magic Human; Tough, Warrior; 
-  \item[Flaws] Wrathful (minor), Weak-Willed
-  \item[Magic Qualities] Gigantic (x3); Greater Immunity to Fire (major virtue)
++ **Size** +4
++ **Season** Summer
++ **Confidence Score** 1 (3)
++ **Virtues** Magic Human; Tough, Warrior; 
++ **Flaws** Wrathful (minor), Weak-Willed
++ **Magic Qualities** Gigantic (x3); Greater Immunity to Fire (major virtue)
        Improved Initiative
-  \item[Inferiorities] 
++ **Inferiorities** 
      Susceptible to Deprivation
-  \item[Personality Traits: Oafish +3
-  \item[Equipment] Frying pan, Partial Fur Armor (leather apron)
-  \item[Vis] 4 Corpus in skull
-\end{description}
++ **Personality Traits: Oafish +3
++ **Equipment** Frying pan, Partial Fur Armor (leather apron)
++ **Vis** 4 Corpus in skull
 
 | Weapon  | Init | Attack | Defense | Damage |
 | :- | :- | :- | :- | :- |
@@ -70,22 +73,20 @@ points of new Virtues to balance it).
 
 ## Template Giant
 
-\begin{description}
-  \item[Magic Might] 12 (Corpus)
-  \item[Characteristics] Int –3, Per +1, Pre 0, Com
++ **Magic Might** 12 (Corpus)
++ **Characteristics** Int –3, Per +1, Pre 0, Com
 –3, Str +12, Sta +3, Dex +2, Qik –2
-  \item[Size] +5
-  \item[Season] Summer
-  \item[Confidence Score] 1 (3)
-  \item[Virtues] Magic Human; Tough, Warrior; 
-  \item[Flaws] Wrathful (minor), Weak-Willed
-  \item[Magic Qualities] Gigantic (x4); Improved Soak;
-  \item[Inferiorities] 
++ **Size** +5
++ **Season** Summer
++ **Confidence Score** 1 (3)
++ **Virtues** Magic Human; Tough, Warrior; 
++ **Flaws** Wrathful (minor), Weak-Willed
++ **Magic Qualities** Gigantic (x4); Improved Soak;
++ **Inferiorities** 
      Susceptible to Deprivation
-  \item[Personality Traits: Oafish +3
-  \item[Equipment] Cudgel, Partial Fur Armor
-  \item[Vis] 3 Corpus in skull
-\end{description}
++ **Personality Traits: Oafish +3
++ **Equipment** Cudgel, Partial Fur Armor
++ **Vis** 3 Corpus in skull
 
 \begin{tabular}{l|rrrr|}
    \hline
@@ -95,8 +96,7 @@ points of new Virtues to balance it).
    \hline
 \end{tabular}
 
-\begin{description}
-   \item[Soak] +9 
++ **Soak** +9 
    \item[Encumbrance] 0
    \item[Wound Penalties: –1 (1–10), –3 (11–20), –5 (21–30),
        Incapacitated (31-40), Dead (41+)
