@@ -35,7 +35,7 @@ If they do, they will find treasure, and scavengers and
 witch hunters will arrive.
 
 
-## The Battle Field}
+## The Battle Field
 
 The battle field is a mess of hundreds of fallen bodies, some simply 
 fallen to mundane blows, but many burnt or twisted in ways that only 
@@ -59,17 +59,15 @@ If the PCs investigate, they find two small clay figurines in her
 belt, as well as five pawns of Herbam vis, and three vials of
 unidentifiable potions.
 
-The clay figurines are charged items (see Section~\ref{item:clayfigurine}).
-\index{magic item!clay figurine}
+The clay figurines are charged items (see [[Clay Figurine]]).
 Crushing one in one's hand makes a leap of homecoming to the 
-Diedne Cave in the North (Section~\ref{sec:diednecave}).
-\index{Diedne Cave}
+[[Diedne Hideout]] in the North.
 
 ### The preciding quaesitoris}
 
-\index{Pontius Arbiter}
 At the far end of the battle field, the magi will recognise
-the body of the preciding quaesitoris.  He wears a helmet,
+the body of the preciding quaesitoris,
+[[Pontius Arbiters]].  He wears a helmet,
 which is his talisman.  The helmet is beautifully adorned with
 a copper rim on the iron structure.  His sword is still in his
 belt.
@@ -81,7 +79,7 @@ effects to record sound, like a dictaphone.
 His clothing is partly burnt, and in the scorched cloth they 
 find the illegible fragments of a diary.
 
-### The flaming swords}
+### The flaming swords
 
 Two identical longswords of superb quality (+1 atk and def)
 \index{magic item!flaming sword}
@@ -96,18 +94,18 @@ not notice the scabbards casually.
 
 The swords are lesser items with the blade of virullent flame.
 
-### Other findings}
+### Other findings
 
 If they look carefully, the characters may find a few more 
 fallen magi and broken talismans.  Some bodies are completely
 incinerated.
 
-\textbf{TODO} clues to a Diedne covenant
+**TODO** clues to a Diedne covenant
 
-## Scavengers}
-\index{scavengers}
+## Scavengers
+#scavenger
 
-Scavengers arrive
++ Scavengers arrive
     --- conflict over loot ---
     they have no interest in the characters if they stay away
 
@@ -115,10 +113,8 @@ Scavengers arrive
 
 ## Witch Hunters
 
-Witch Hunters arrive
++ Witch Hunters arrive
     --- the witch hunters will be suspicious of everybody in the area
-
-\textbf{TODO}
 
 ## Continuations
 
@@ -139,7 +135,7 @@ have suffered from the war between wizards.  Thus even a trip to the market
 to buy foodstuff may become a story.
 
 
-## Into Northumbria}
+## Into Northumbria
 
 When we played this, the characters were scared by the witch hunts
 in Mercia and decided to head for Lux Draconis in Northumbria.
@@ -152,11 +148,9 @@ in Mercia and decided to head for Lux Draconis in Northumbria.
 
 ## NPCs
 
-### Scavengers}
+### Scavengers
 
-\textbf{TODO}
-
-### Witch Hunters}
+### Witch Hunter
 
 + [[Wulfric the Witch Hunter]]
 
@@ -171,5 +165,8 @@ forged into the hilt of his longsword.
 
 Use core book templates for the knights.
 
-\textbf{Magic Resistance} 10
++ **Magic Resistance** 10
 
+# Continuations
+
++ [[Leaving the Battle Field]]
