@@ -36,7 +36,7 @@ tags:
     #hedge-wizard
     try to settle where the Order is no longer present.
     + Gruagachan of Scotland
-           #gruagachan
+           #hedge-wizard/gruagachan
     + Folk Witches of England
            #hedge-wizard/folk-witch
     + Norse Wizards and Witches in Knut's entourage, particularly
