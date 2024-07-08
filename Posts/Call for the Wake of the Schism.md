@@ -1,3 +1,7 @@
+---
+tags:
+  - saga/schism
+---
 
 **Title:** Wake of the Schism
 

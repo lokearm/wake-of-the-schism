@@ -1,5 +1,7 @@
 ---
 title: Chapter 2.  Initial Posts.
+tags:
+  - saga/schism
 ---
 
 # First Post - North

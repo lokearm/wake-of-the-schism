@@ -1,3 +1,7 @@
+---
+tags:
+  - saga/schism
+---
 
 
 There is no shortage of good armour once Rubellius start looting.  Selecting the best armour and removing it is a tedious process, and Rubellius takes his time to pile up as much as he can carry.  There is no armour of particular quality, but he does notice two superb longswords dropped in a pile of dead grogs whose armour he removes in the middle of the field.
