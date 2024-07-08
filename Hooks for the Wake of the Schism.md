@@ -38,7 +38,7 @@ tags:
     + Gruagachan of Scotland
            #gruagachan
     + Folk Witches of England
-           #folk-witch
+           #hedge-wizard/folk-witch
     + Norse Wizards and Witches in Knut's entourage, particularly
            folk witches and vitkir, possibly night walkers.
 1.  [[Eadric Streona]]
@@ -53,7 +53,7 @@ tags:
 
 Stories about the last events of the Schism War.
 
-+ Redcap in Distress #redcap
++ Redcap in Distress #magus/redcap
       Redcaps travel between Northumbria and the continent, and the
       Diedne try to stop them.
     + stopped by witch hunters
@@ -73,7 +73,7 @@ Both magic and mundane relations matter.
       Mercurian roots of magic.  They are, at this point in time,
       rather militant and power hungry.
 + The Vitkir of King [[Knut of Denmark]]
-      #vitkir
+      #hedge-wizard/vitkir
 
 ## Mystic Locations (interlude)}
 

@@ -1,8 +1,10 @@
 ---
 title: Wake of the Schism
 tags:
-   - saga/schism
-aliases: [ "#saga/schism" ]
+  - saga/schism
+  - MOC
+aliases:
+  - "#saga/schism"
 ---
 
 + [[Brief for the Wake of the Schism]]

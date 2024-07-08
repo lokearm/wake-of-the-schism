@@ -15,7 +15,7 @@ tags:
 
 #giant
 A redcap is held prisoner, serving as kitchen help.
-#redcap
+#magus/redcap
 
 ## The golden chain
 

@@ -106,7 +106,7 @@ Some is conjecture, but most is just fiction.
 
 ## The Redcaps in the Schism
 
-#redcap
+#magus/redcap
 The Redcaps have suffered from many Diedne raids, and towards the
 end of the Schism war, they are few and far between.
 #Mercere-Portal
