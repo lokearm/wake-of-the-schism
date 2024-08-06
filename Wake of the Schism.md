@@ -7,7 +7,8 @@ aliases:
   - "#saga/schism"
 ---
 
-+ [[Brief for the Wake of the Schism]]
++ [[Writeup of the Wake of the Schism]]
+	+ [[Brief for the Wake of the Schism]]
 + [[Actual Play for the Wake of the Schism]]
 + [Setting](http://rpg.schaathun.net/blog/Schism/Overview)
   (generic description)

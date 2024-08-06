@@ -1,7 +1,8 @@
 ---
 title: Brief for the Wake of the Schism
 tags:
-   - saga/schism
+  - saga/schism
+  - writeup/schism/introduction
 ---
 
 # Introduction
@@ -33,7 +34,7 @@ idea is built on a few core ideas.
 
 This document is not written as a sequential storyline, nor is it a pure 
 description of a setting.  It is more of a hybrid, exploring the setting
-as the charactes might in play, without assuming anything about the
+as the characters might in play, without assuming anything about the
 characters' actions.  
 The most detailed chapters are written as first encounters, 
 trying to elaborate a scene that can be played, detailing an NPC
@@ -66,7 +67,7 @@ Some is conjecture, but most is just fiction.
 ## Timeline
 
 + *1003-* official start of the Schism War [HoH:TL:144]
-+ 1003] Fall of Lumen in Mercia.  #covenant/Lumen
++ 1003 Fall of Lumen in Mercia.  #covenant/Lumen
     + In the first years, there were many battles, mainly on individual covenants.
     + Diedne seemed to have the upper hand.
 + 1008 Fall of Roma Nova in Kent.

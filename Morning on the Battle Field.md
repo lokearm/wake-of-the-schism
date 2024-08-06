@@ -1,8 +1,9 @@
---
+---
 title: Morning after the Battle
 tags:
-   - story
-   - saga/schism
+  - story
+  - saga/schism
+  - writeup/schism/story
 ---
 
 # Morning after the Battle
@@ -24,7 +25,7 @@ the history as well as the storyguide as they explore the battle field.
 Characters may have been fighting in the battle, but they may also have
 arrived late, been held hostage, or otherwise not participated.
 However, they are all magi with no fixed abode, whether they have been
-campaigning for years or their covenant (probably [[Castellum Veridian]])
+campaigning for years or their covenant (e.g. [[Castellum Veridian]])
 has recently fallen.
 
 The battle field is on the border between [[Mercia]] 
@@ -65,7 +66,7 @@ Crushing one in one's hand makes a leap of homecoming to the
 
 ### The preciding quaesitoris}
 
-At the far end of the battle field, the magi will recognise
+At the far end of the battle field, close to Diana of Diedne, the magi will recognise
 the body of the preciding quaesitoris,
 [[Pontius Arbiters]].  He wears a helmet,
 which is his talisman.  The helmet is beautifully adorned with
@@ -79,12 +80,13 @@ effects to record sound, like a dictaphone.
 His clothing is partly burnt, and in the scorched cloth they 
 find the illegible fragments of a diary.
 
+Five shield grogs have fallen between the two magi.
 ### The flaming swords
 
 Two identical longswords of superb quality (+1 atk and def)
-\index{magic item!flaming sword}
+#magic-item/flaming-sword
 have been wielded by two shield grogs.  The grogs are fallen
-in a pile of other bodies, and the swords have fallen randomly
+in a pile of other bodies in the middle of the battle field, and the swords have fallen randomly
 to the ground.
 
 The trigger is linked to the scabbards which will only

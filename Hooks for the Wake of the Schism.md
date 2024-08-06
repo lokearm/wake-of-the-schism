@@ -1,19 +1,20 @@
 ---
 title: Story Hooks for the Wake of the Schism
 tags:
-   - saga/schism
+  - saga/schism
+  - writeup/schism/hooks
 ---
 
 # Story Hooks for the Wake of the Schism
 
-## Current Plotlines}
+## Current Plotlines
 
 + Stray Diedne --- the last of their house
     + or a Diedne apprentice
 + The Guernicus coverup
 + Hermetic rivalry
 
-## Background Themes}
+## Background Themes
 
 + [[Blackthorn]] rises to power.  #covenant  #tremere
       House Tremere will attempt to dominate the tribunal and
@@ -21,7 +22,7 @@ tags:
       [[Ungulus]] 
 + Building the covenant under mundane oppression.
 
-### Factions and Antagonists}
+### Factions and Antagonists
   
 1.  The Order of Hermes tries to win the war.  The PCs may encounter
     different groups with different roles, and some of them may need
@@ -75,7 +76,7 @@ Both magic and mundane relations matter.
 + The Vitkir of King [[Knut of Denmark]]
       #hedge-wizard/vitkir
 
-## Mystic Locations (interlude)}
+## Mystic Locations (interlude)
 
 Stories to explore abandoned sites with an interesting
 history, be they abandoned in the Schism or long before it.
@@ -84,7 +85,7 @@ history, be they abandoned in the Schism or long before it.
 + Infernal Battle Field from [Mythic Places]
 + Exploring a Sacked Covenant
 
-## Quaesitorial Coverup}
+## Quaesitorial Coverup
 
 It is important for House Guernicus to hide the true nature
 of the Diedne and to preserve the story that they were devil

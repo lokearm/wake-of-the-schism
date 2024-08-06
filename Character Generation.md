@@ -1,7 +1,8 @@
 ---
 title: Character Generation for the Wake of the Schism
 tags:
-   - saga/schism
+  - saga/schism
+  - writeup/schism/chargen
 ---
 
 # Character Generation for the Wake of the Schism
@@ -19,34 +20,17 @@ They may or may not have a common purpose other than surviving.
 However, the common backstory will decide on the precise setting
 and the initial stories, and therefore it is important.
 
-**Game Rule (Eligible Houses)**
-    The *Diedne Magic* virtue is allowed, but should not be taken lightly.
-    A solid backstory is required, and the *dark secret* should have
-    harsh consequences.
++ **Game Rule (Eligible Houses)**
+    + The *Diedne Magic* virtue is allowed, but should not be taken lightly. A solid backstory is required, and the *dark secret* should have harsh consequences.
+    + The Tremere do not join multi-house covenants at this time, which may mean that Tremere is not appropriate for player  characters unless they want an all-Tremere party.
++ **Game Rule (Older Magi)**
+    + If the characters decide to play older magi, core rules apply. The magi will not have had access to a lab or a library after gauntlet, so advancement will always be 30xp or spell levels per year.
++ **Rule option**
+    + Each magus starts with some resources using the [Covenant Dowry](http://rpg.schaathun.net/blog/Covenant%20Dowry) system. The player has to declare how these resources were obtained, as part of their background.  It may well be loot from the war.
++ **Rule option (Restricted Supplements)**
+    + Characters should be built using the Core Rulebook and the appropriate chapter of *Houses of Hermes*. Any other book is subject to troupe approval.
 
-    The Tremere do not join multi-house covenants at this time,
-    which may mean that Tremere is not appropriate for player 
-    characters unless they want an all-Tremere party.
-
-**Game Rule (Older Magi)**
-    If the characters decide to play older magi, core rules apply.
-    The magi will not have had access to a lab or a library after
-    gauntlet, so advancement will always be 30xp or spell levels
-    per year.
-
-**Rule option**
-    Each magus starts with some resources using the
-    [Covenant Dowry](http://rpg.schaathun.net/blog/Covenant%20Dowry)
-    system.
-    The player has to declare how these resources were obtained,
-    as part of their background.  It may well be loot from the war.
-
-**Rule option (Restricted Supplements)**
-    Characters should be built using the Core Rulebook and the appropriate
-    chapter of *Houses of Hermes*.
-    Any other book is subject to troupe approval.
-
-## Background}
+## Background
 
 The players need to declare what the character
 has been doing during the Schism War.

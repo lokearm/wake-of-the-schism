@@ -1,8 +1,9 @@
 ---
 title: New arrivals from the Continent
 tags:
-   - story
-   - saga/schism
+  - story
+  - saga/schism
+  - writeup/schism/story
 ---
 
 # New arrivals from the Continent
@@ -19,13 +20,13 @@ When we played it, there was a redcap in the party, and his brief is
 included below.
 
 
-+  See Redcap Brief}
++  See [[Redcap Brief for Wake of the Schism]]
     + The redcap brief can also be used for ideas for information available
       to other players.
 
 ## Rendez-Vous in Calais
 
-\index{Calais}
+#location/calais
 Calais in the early 11th century is a Flemish trade town.
 \index{Old Broom, the}
 The Old Broom is an inn run by a retired shield grog from a
@@ -79,6 +80,5 @@ to remove them.  For instance,
 
 The journey across to Dover, through Sussex, and past London is likely
 to be uneventful, especially if Gifted magi keep a low profile.
-When they approach Nottingham, they run into the druid boy, see
-Chapter~\ref{ch:druid}.
+When they approach Nottingham, they run into the [[Druid Boy]].
 

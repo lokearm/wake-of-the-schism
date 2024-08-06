@@ -1,5 +1,7 @@
 ---
 title: Leaving the Battle Field
+tags:
+  - saga/schism
 ---
 
 # Clues to find
@@ -12,6 +14,7 @@ title: Leaving the Battle Field
 4. After Eadric banned sorcery, wars and raids seems to have ended in Mercia
 5. Diedne hideout
     - army marching South. Where did they come from?  
+6. [[Travel into Northumbria]]
 
 
 # Story

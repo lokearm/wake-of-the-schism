@@ -5,7 +5,7 @@ tags:
    - saga/schism
 ---
 
-## Redcap Brief}
+## Redcap Brief
 
 When we played this, one of the players played a redcap.
 Arriving from the continent, they would have been tasked
@@ -50,12 +50,12 @@ From the other covenants there have been little or no news for several years.
 + [[Castellum Veridian]] founded 898 in the Sherwood forest, East in Mercia.
      A [[Janus ex Flambeau]] is known to reside here.
 
-### Other Information}
+### Mundane Situation
 
 [[Eadric Streona]],
 the Ealdorman of Mercia, outlawed magic completely soon when he took power in 1007.  This bold move has also influenced attitudes in East Anglia and Wessex, even if it is not official law there.  The ban has caused serious problems to many Hermetic Magi and one or two covenants fell as a direct result.  Redcaps are warned to avoid rousing suspicion or risking associations with the Order.
 
-### Other points of contact
+### Contact point in Calais
 
 + [[Carl the innkeeper]]
 
@@ -71,7 +71,7 @@ as they see fit.  However, the following objectives are important for the Order.
     2. Please return contact details for remaining quaesitores in the tribunal.
 2. Get updated inforamtion about current Hermetic population and infrastructure, on behalf of houses Guernicus and Mercere.
     1. visit Lux Draconis and Castellum Veridian
-    2. requires news about Reynard ex Mercere
+    2. locate Reynard ex Mercere
     3. visit Castrum Antiquum if possible,
 	       but prioritise returning messages from the other two covenants before Winter.
 3. News may be passed to the redcap Maine ex Mercere at Ungulus,
