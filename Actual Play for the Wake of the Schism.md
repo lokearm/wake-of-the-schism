@@ -2,6 +2,7 @@
 title: Actual Play for the Wake of the Schism
 tags:
   - saga/schism
+  - actualplay
 ---
 
 # Chapter 1.
@@ -30,7 +31,7 @@ tags:
 
 # Chapter 2.  
 
-+ [Posts/Chapter2]()
++ [[Posts/Chapter2]]
 
 + The Druids must have some permanent locale, at least to
   have a witch's kitchen

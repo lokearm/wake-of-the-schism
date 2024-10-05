@@ -15,7 +15,7 @@ covenants in Northumbria.
 The Covenant of [[Castrum Antiquum]] is
 located in a turret on Hadrian's Wall, between [[Corbridge]] and
 Wallsend (Newcastle).
-Ungulus is in the [[Lake District]] in Western Northumbria.
+[[Ungulus]] is in the [[Lake District]] in Western Northumbria.
 
 If the party comes from the events in Chapter~\ref{ch:starter},
 they will probably take the Roman road from Nottingham and York
