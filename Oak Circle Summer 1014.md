@@ -1,7 +1,6 @@
 ---
 tags:
-  - saga/schism
-  - actualplay
+  - saga/schism/annals
 ---
 
 + talk to the [[King of the White Foam]]

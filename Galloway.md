@@ -7,10 +7,9 @@ tags:
 
 # Galloway
 
-When the party finds themselves at Ungulus, \index{Ungulus}
-they will be urged on a quest
+When the party finds themselves at [[Ungulus]] they will be urged on a quest
 into Galloway in Loch Leglean, to try to find the missing magi.  The main,
-but limited, source to recent events is Caela. \index{Caela filia Tacitus}
+but limited, source to recent events is [[Caela filia Tacitus]]. 
 They may find general information in the covenant library 
 (Section~\ref{sec:ungulus:library}), including letters and diaries which
 may be more up to date than the tractatus.
