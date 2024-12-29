@@ -1,8 +1,9 @@
 ---
 title: Starter Scenes
 tags:
-   - story
-   - saga/schism
+  - story
+  - saga/schism
+  - writeup/schism
 ---
 
 
