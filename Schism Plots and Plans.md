@@ -3,6 +3,13 @@ tags:
   - saga/schism/plot
 ---
 
++ Summer/Autumn 1014
+	+ Settling at the [[Oak Circle]]
+	+ The brigands at [[Ungulus]]
++ [ ] Check income and plans for the [[Oak Circle]] site
++ [ ] Loose ends from loot obtained
++ [ ] [[Wulfric the Witch Hunter]]'s next move
++ Late 1015 [[Knut of Denmark]] lands in Wessex
 
 
 # Story Flaws
@@ -44,25 +51,17 @@ tags:
 
 # NPCs
 
-1.  Order of Hermes
-    - hoplit
-    - redcap - possibly one in distress
-    - quaesitoris - possibly in need of help, possibly covering up something.
-2.  Diedne
-    - Diedne spy
-    - Diedne hermit
-3.  Hedge Wizard
-    - gruagachan
-    - English folk Witch
-    - Norse folk Witch
-    - vitkir
-4.  Eadric
-    - knight
-    - witch hunter
-    - ranger
-5.  New Order
-    - ???
-6.  Mundane, nes
-    - battle scavengers
++  Order of Hermes
+	+ the Tremere of [[Blackthorn]]
+	+ New Order ? - from Cad Gadu ?
++  Diedne
+    - Tessa's lover
+-  [[Knut of Denmark]]
+	- Vitkir at his court
+- [[Wulfric the Witch Hunter]]
++  Mundane neighbours
+	+ A knight setting up a village near Ungulus
+		+ fealty to the lord of Carlisle
+    - Carlisle
     - robber baron
-    - the historian
+    - Lords curious about the tower at Ungulus
