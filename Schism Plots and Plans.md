@@ -4,7 +4,7 @@ tags:
 ---
 
 + Summer/Autumn 1014
-	+ Settling at the [[Oak Circle]]
+	+ Settling at the [[Oak Circle Covenant]]
 	+ The brigands at [[Ungulus]]
 + [ ] Check income and plans for the [[Oak Circle]] site
 + [ ] Loose ends from loot obtained

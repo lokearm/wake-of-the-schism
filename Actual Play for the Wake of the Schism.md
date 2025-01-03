@@ -42,7 +42,7 @@ tags:
 	    + [Chapter 11 where Thadeus gathers a party to return to Wicker Hill (End of Spring 1014)](https://forum.atlas-games.com/t/chapter-11-where-thadeus-gathers-a-party-to-return-to-wicker-hill-end-of-spring-1014/173410/271)
 	    + [Chapter 11bis where Iago brings the loot back](https://forum.atlas-games.com/t/chapter-11bis-where-iago-brings-the-loot-back/173472/149)
 + Summer 1014
-	+ Settling at the [[Oak Circle]]
+	+ Settling at the [[Oak Circle Summer 1014]]
 	    + [Chapter 12 when the magæ travel to settle elsewhere, taking Thom along](https://forum.atlas-games.com/t/chapter-12-when-the-magae-travel-to-settle-elsewhere-taking-thom-along/173599/120)
 	    + [Chapter 13 where Betula botches and explores some enigma (Summer 1014)](https://forum.atlas-games.com/t/chapter-13-where-betula-botches-and-explores-some-enigma-summer-1014/173808/45)
 	+ [[Nauvi goes to Lincoln]]
