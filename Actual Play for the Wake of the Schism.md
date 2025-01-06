@@ -34,7 +34,7 @@ tags:
     + [Chapter 7bis: The Charter (End of Autumn 1013)](https://forum.atlas-games.com/t/chapter-7bis-the-charter-end-of-autumn-1013/173238/67)
 + Winter 1014 downtime at [[Ungulus]]
     + [Chapter 8. Winter 1013 and Spring 1014 at Ungulus](https://forum.atlas-games.com/t/chapter-8-winter-1013-and-spring-1014-at-ungulus/173235/55)
-+ Spring 1014
++ [[Spring 1014]]
     + [Chapter 9 where Cath’rinne goes to Edinburgh in Spring 1014](https://forum.atlas-games.com/t/chapter-9-where-cathrinne-goes-to-edinburgh-in-spring-1014/173282/33)
     + [Chapter 9bis where Finn goes to Carlisle in Spring 1014](https://forum.atlas-games.com/t/chapter-9bis-where-finn-goes-to-carlisle-in-spring-1014/173283/205)
     + [Chapter 10 when a visitor arrives after the lambing (Spring 1014)](https://forum.atlas-games.com/t/chapter-10-when-a-visitor-arrives-after-the-lambing-spring-1014/173388/77)
