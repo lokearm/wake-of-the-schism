@@ -8,10 +8,18 @@ tags:
 	+ The brigands at [[Ungulus]]
 + [ ] Check income and plans for the [[Oak Circle]] site
 + [ ] Loose ends from loot obtained
-+ [ ] [[Wulfric the Witch Hunter]]'s next move
-+ Late 1015 [[Knut of Denmark]] lands in Wessex
++ [x] [[Plots with Wulfric]]
 
-
++ Upcoming 1015
+	+ [[Plots with Wulfric]]
+		+ hunts other witches in [[Northumbria]]
+			+ Diedne spies burnt with their [[Raven Cloak]]s
+			+ positions himself to defeat [[Ungulus]]
+		+ the [[Sheriff of Cumbria]] visits [[Ungulus]] to seek an alliance
+	+ Late 1015 [[Knut of Denmark]] lands in Wessex
++ Upcoming 1016
+	+ [[Knut of Denmark]] conquers England
+	+ Norse wizards and witches explore the land on behalf of Knut's court
 # Story Flaws
 
 + **Magi**
