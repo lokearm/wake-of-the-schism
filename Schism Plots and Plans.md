@@ -6,10 +6,16 @@ tags:
 + Summer/Autumn 1014
 	+ Settling at the [[Oak Circle Covenant]]
 	+ The brigands at [[Ungulus]]
+	+ Nauvi returns
 + [ ] Check income and plans for the [[Oak Circle]] site
 + [ ] Loose ends from loot obtained
 + [x] [[Plots with Wulfric]]
++ [[Schism Loot and Loose ends]]
 
++ Loose ends
+	+ Settling at [[Oak Circle Covenant]]
++ Possibly loose ends
+	+ Covenfolk loyalty
 + Upcoming 1015
 	+ [[Plots with Wulfric]]
 		+ hunts other witches in [[Northumbria]]
