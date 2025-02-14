@@ -7,7 +7,7 @@ tags:
 	+ Settling at the [[Oak Circle Covenant]]
 	+ The brigands at [[Ungulus]]
 	+ Nauvi returns
-+ [ ] Check income and plans for the [[Oak Circle]] site
++ [x] Check income and plans for the [[Oak Circle]] site
 + [ ] Loose ends from loot obtained
 + [x] [[Plots with Wulfric]]
 + [[Schism Loot and Loose ends]]

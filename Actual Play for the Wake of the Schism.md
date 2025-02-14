@@ -50,6 +50,11 @@ tags:
 	+ At [[Ungulus]]
 	    + [Chapter 14 Back at the Covenant](https://forum.atlas-games.com/t/chapter-14-back-at-the-covenant/174062/4)
 	    + [Chapter 15 where Elric makes his appearance (End of Summer 1014)](https://forum.atlas-games.com/t/chapter-15-where-elric-makes-his-appearance-end-of-summer-1014/174506/14)
-
++ Autumn - Winter 1014: [[Ungulus Chapter 16]]
++ Spring 1015
+	+ [[Ungulus Spring 1015]]
+	+ [[Oak Circle Spring 1015]]
++ Summer 1015
+	+ https://forum.atlas-games.com/t/chapter-16-council-meeting-autumn-and-winter-1014/174595/201?u=loke
 
 
