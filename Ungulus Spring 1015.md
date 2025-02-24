@@ -2,6 +2,8 @@
 tags:
   - saga/schism
 ---
++ **Events**
+	+ 
 + What does Wulfric do? From [[Plots with Wulfric]]
 	+ [[Wulfric the Witch Hunter]] positions himself to defeat [[Ungulus]]
 	+ He hunts other witches in [[Northumbria]]
