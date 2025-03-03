@@ -21,7 +21,7 @@ tags:
 		+ hunts other witches in [[Northumbria]]
 			+ Diedne spies burnt with their [[Raven Cloak]]s
 			+ positions himself to defeat [[Ungulus]]
-		+ the [[Sheriff of Cumbria]] visits [[Ungulus]] to seek an alliance
+		+ the [[Osbert, Sheriff of Cumbria]] visits [[Ungulus]] to seek an alliance
 	+ Late 1015 [[Knut of Denmark]] lands in Wessex
 + Upcoming 1016
 	+ [[Knut of Denmark]] conquers England
