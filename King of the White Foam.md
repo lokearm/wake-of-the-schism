@@ -68,3 +68,5 @@ may welcome them.
 > Who is this mortal who dares want to see me the *King*?
 
 
+
++ [Alliance made](https://forum.atlas-games.com/t/chapter-12-when-the-magae-travel-to-settle-elsewhere-taking-thom-along/173599/116?u=loke)
