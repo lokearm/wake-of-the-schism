@@ -13,4 +13,3 @@ tags:
 	+ highly cognizant collector of human art
 + [[Forest Faeries of the Ure Valley]]
 + [[Ure Valley]]
-+ 
