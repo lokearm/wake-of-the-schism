@@ -51,6 +51,12 @@ tags:
 	    + [Chapter 14 Back at the Covenant](https://forum.atlas-games.com/t/chapter-14-back-at-the-covenant/174062/4)
 	    + [Chapter 15 where Elric makes his appearance (End of Summer 1014)](https://forum.atlas-games.com/t/chapter-15-where-elric-makes-his-appearance-end-of-summer-1014/174506/14)
 + Autumn - Winter 1014: [[Ungulus Chapter 16]]
++ Reputations acquired
+	+ Goat thieves in [[Corbridge]]
+	+ Janus the incinerator
+	+ Friar and the Giant who took out [[Wulfric the Witch Hunter]] near Lincoln
+		+ The bard with the colourful hat
+	+ The friar with the box in Carlisle
 + Spring 1015
 	+ [[Ungulus Spring 1015]]
 	+ [[Oak Circle Spring 1015]]
