@@ -1,0 +1,8 @@
+{
+	"nodes":[
+		{"id":"8366d7bb3138dedc","x":-580,"y":-280,"width":820,"height":560,"type":"group","label":"Inner Farne"},
+		{"id":"df0dcf8f2dc0355c","x":-560,"y":40,"width":380,"height":220,"type":"file","file":"Location/Inner Farne.md"},
+		{"id":"7fff8deba5ac95d4","x":-180,"y":-260,"width":400,"height":240,"type":"file","file":"Location/Wideopens.md"}
+	],
+	"edges":[]
+}
