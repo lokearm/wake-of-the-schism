@@ -3,6 +3,7 @@ title: Carl the Innkeeper
 tags:
   - NPC
   - innkeeper
+  - saga/schism
 ---
 
 Carl 
